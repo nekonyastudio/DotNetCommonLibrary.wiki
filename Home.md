@@ -1,12 +1,18 @@
-Nekonya Studio .NET 公共库
+## Nekonya Studio .NET 公共库
 
-# Nekonya.Common
 
-## Contents
+### 方法扩展
 
-- [ArrayExtend](#T-Nekonya-ArrayExtend 'Nekonya.ArrayExtend')
-- [ArrayUtil](#T-Nekonya-Utils-ArrayUtil 'Nekonya.Utils.ArrayUtil')
-- [DictionaryExtend](#T-Nekonya-DictionaryExtend 'Nekonya.DictionaryExtend')
-- [EncryUtil](#T-Nekonya-Utils-EncryUtil 'Nekonya.Utils.EncryUtil')
-- [ListExtend](#T-Nekonya-ListExtend 'Nekonya.ListExtend')
-- [StringExtend](#T-Nekonya-StringExtend 'Nekonya.StringExtend')
+- 数组扩展 [ArrayExtend](#)
+- 字典扩展 [DictionaryExtend](#)
+- List扩展 [ListExtend](#)
+- 字符串扩展 [StringExtend](#)
+
+<br>
+
+------
+
+### 工具类
+
+- 数组工具 [ArrayUtil](#)
+- 加解密工具 [EncryUtil](#)
