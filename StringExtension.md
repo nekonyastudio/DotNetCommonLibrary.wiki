@@ -75,3 +75,67 @@ string text = str1.DecodeBase64(); //text is "abc123456"
 ```
 
 <br>
+
+## IsNullOrEmpty
+
+``` csharp
+string IsNullOrEmpty()
+```
+
+字符串是否为空
+
+用例：
+
+``` csharp
+string text = "abc";
+if(text.IsNullOrEmpty())
+{
+    //xxxxx
+}
+```
+
+<br>
+
+## IsNullOrWhiteSpace
+
+``` csharp
+string IsNullOrWhiteSpace()
+```
+
+字符串是否为空或空格
+
+用例：
+
+``` csharp
+string text = "abc";
+if(text.IsNullOrWhiteSpace())
+{
+    //xxxxx
+}
+```
+
+<br>
+
+## GetMD5
+
+``` csharp
+string GetMD5()
+```
+
+获取字符串的MD5
+
+参数:
+
+|参数|类型|说明|默认值|
+|----|-----|-----|----|
+|`lower`|`bool`|获取小写md5|`true`|
+|`shortMD5`|`bool`|获取16位短md5|`false`|
+
+用例：
+
+``` csharp
+string text = "abc";
+string md5_str = text.GetMD5(true);
+```
+
+<br>
